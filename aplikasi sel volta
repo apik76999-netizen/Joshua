@@ -1,31 +1,30 @@
+import time
+import os
 
-print("================================")
-print("       APLIKASI SEL VOLTA")
-print("================================")
+frame1 = r"""
+  /\_/\  
+ ( o.o )  ♪~
+  > ^ <  
+ /|   |\ 
+"""
 
-print("\nMasukkan data potensial reduksi standar:")
+frame2 = r"""
+  /\_/\  
+ ( ^.^ )  ~♪
+  > v <  
+ \|   |/ 
+"""
 
-anoda = input("Nama logam anoda: ")
-katoda = input("Nama logam katoda: ")
-
-E_anoda = float(input("Potensial reduksi anoda (V): "))
-E_katoda = float(input("Potensial reduksi katoda (V): "))
-
-# Menghitung potensial sel
-E_sel = E_katoda - E_anoda
-
-print("\n========== HASIL ==========")
-print("Anoda  :", anoda)
-print("Katoda :", katoda)
-print("E° Anoda  :", E_anoda, "V")
-print("E° Katoda :", E_katoda, "V")
-print("E° Sel    :", round(E_sel, 2), "V")
-
-if E_sel > 0:
-    print("Reaksi bersifat SPONTAN")
-elif E_sel < 0:
-    print("Reaksi bersifat TIDAK SPONTAN")
-else:
-    print("Reaksi berada dalam KESETIMBANGAN")
-
-print("===========================")
+try:
+    while True:
+        os.system('cls' if os.name == 'nt' else 'clear')
+        print(frame1)
+        print("Kucing lagi asyik joget...")
+        time.sleep(0.4)
+        
+        os.system('cls' if os.name == 'nt' else 'clear')
+        print(frame2)
+        print("Kucing lagi asyik joget...")
+        time.sleep(0.4)
+except KeyboardInterrupt:
+    print("\nAnimasi berhenti!")
