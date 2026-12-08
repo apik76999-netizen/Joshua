@@ -1,0 +1,31 @@
+
+print("================================")
+print("       APLIKASI SEL VOLTA")
+print("================================")
+
+print("\nMasukkan data potensial reduksi standar:")
+
+anoda = input("Nama logam anoda: ")
+katoda = input("Nama logam katoda: ")
+
+E_anoda = float(input("Potensial reduksi anoda (V): "))
+E_katoda = float(input("Potensial reduksi katoda (V): "))
+
+# Menghitung potensial sel
+E_sel = E_katoda - E_anoda
+
+print("\n========== HASIL ==========")
+print("Anoda  :", anoda)
+print("Katoda :", katoda)
+print("E° Anoda  :", E_anoda, "V")
+print("E° Katoda :", E_katoda, "V")
+print("E° Sel    :", round(E_sel, 2), "V")
+
+if E_sel > 0:
+    print("Reaksi bersifat SPONTAN")
+elif E_sel < 0:
+    print("Reaksi bersifat TIDAK SPONTAN")
+else:
+    print("Reaksi berada dalam KESETIMBANGAN")
+
+print("===========================")
